@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="My Digital CV - Lisa Rahmadani Ismail L, mahasiswi Teknologi Informasi Universitas Teuku Umar.">
+    <title>My Digital CV - Lisa Rahmadani Ismail L</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">  
+</head>
+<body>
+
+    <!-- MENU NAVIGASI -->
+    <nav id="navbar">
+        <a href="#home" class="brand">
+            <span class="brand-dot">L</span>
+            <span>Lisa Rahmadani Ismail L</span>
+        </a>
+
+        <div class="nav-links" id="navLinks">
+            <a href="#home">Home</a>
+            <a href="#about">About Me</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#experience">Experience</a>
+            <a href="#certificates">Certificates</a>
+            <a href="#portfolio">Portfolio</a>
+            <a href="#contact">Contact</a>
+        </div>
+
+        <div class="nav-actions">
+            <button id="themeBtn" class="btn-theme" onclick="toggleTheme()">🌙 Mode Gelap</button>
+            <button class="menu-btn" id="menuBtn" onclick="toggleMenu()" aria-label="Buka menu" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- 1. HOME -->
+    <section id="home" class="home">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+
+        <div class="home-text">
+            <p class="chip">✨ My Digital CV</p>
+            <h1>Halo, saya<br><span class="name-mark">Lisa Rahmadani Ismail L</span></h1>
+            <h2><span id="typing" aria-live="polite">Mahasiswi Teknologi Informasi</span><span class="cursor" aria-hidden="true">|</span></h2>
+            <p>Biasa dipanggil <strong>Isaak</strong>. Mahasiswi semester 7 Teknologi Informasi, Universitas Teuku Umar, asal Meulaboh.</p>
+            <p>Suka mencoba hal baru, dan sedang membangun jalan menjadi orang sukses.</p>
+            <div class="home-buttons">
+                <a href="#about" class="btn">Kenali Saya</a>
+                <a href="#portfolio" class="btn btn-outline">Lihat Portfolio</a>
+                <a href="files/CV_Lisa_Rahmadani_Ismail_L.pdf" class="btn btn-outline" download>⬇ Download CV</a>
+            </div>
+        </div>
+
+        <div class="home-photo">
+            <div class="photo-ring"></div>
+            <div class="photo-frame">
+                <img src="images/Lisa.png" alt="Foto Lisa Rahmadani Ismail L" class="foto-profil">
+            </div>
+            <span class="float-badge fb-1">🥈 Silver Medal IFLC 2026</span>
+            <span class="float-badge fb-2">💻 Teknologi Informasi</span>
+        </div>
+    </section>
+
+    <svg class="wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M0,40 C240,100 480,0 720,40 C960,80 1200,10 1440,50 L1440,0 L0,0 Z"></path>
+    </svg>
+
+    <!-- 2. ABOUT ME -->
+    <section id="about" class="split">
+        <div class="section-head">
+            <h2>About Me</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="about-body reveal">
+            <p class="lead">Perkenalkan, saya Lisa Rahmadani Ismail L, biasa dipanggil Isaak.</p>
+            <p>Saya mahasiswi semester 7 Program Studi Teknologi Informasi, Fakultas Teknik,
+            Universitas Teuku Umar. Saya suka mencoba hal baru, dan di luar kuliah saya
+            aktif berolahraga, terutama berlari dan berenang.</p>
+            <p>Saat ini saya dipercaya sebagai Kepala Divisi Humas di HIMATIF.
+            Cita-cita saya sederhana: menjadi orang sukses.</p>
+
+            <dl class="info-list">
+                <div><dt>Nama lengkap</dt><dd>Lisa Rahmadani Ismail L</dd></div>
+                <div><dt>Panggilan</dt><dd>Isaak</dd></div>
+                <div><dt>Tempat, tanggal lahir</dt><dd>Meulaboh, 24 Oktober 2005</dd></div>
+                <div><dt>Domisili</dt><dd>Meulaboh</dd></div>
+                <div><dt>Status</dt><dd>Mahasiswi semester 7</dd></div>
+                <div><dt>Cita-cita</dt><dd>Menjadi orang sukses</dd></div>
+            </dl>
+
+            <div class="about-tags">
+                <span class="tag">🏃‍♀️ Berlari</span>
+                <span class="tag">🏊‍♀️ Berenang</span>
+                <span class="tag">⚽ Berolahraga</span>
+                <span class="tag">🌱 Suka Mencoba Hal Baru</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. EDUCATION -->
+    <section id="education" class="alt">
+        <div class="section-head center">
+            <h2>Education</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="edu-list">
+            <div class="card card-edu reveal">
+                <div class="icon-bubble">🎓</div>
+                <div>
+                    <h3>Universitas Teuku Umar</h3>
+                    <p class="strong">S1 Teknologi Informasi, Fakultas Teknik</p>
+                    <p class="period">2023 - sekarang · Semester 7</p>
+                </div>
+            </div>
+            <div class="card card-edu reveal">
+                <div class="icon-bubble">🏫</div>
+                <div>
+                    <h3>SMA Negeri 1 Meulaboh</h3>
+                    <p class="strong">Sekolah Menengah Atas</p>
+                    <p class="period">Lulus tahun 2023</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SKILLS -->
+    <section id="skills">
+        <div class="section-head center">
+            <h2>My Skills</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="skills-wrap">
+            <div class="skill-bars card reveal">
+                <h3>🛠️ Technical &amp; Programming Skills</h3>
+                <div class="bar-item" data-level="92">
+                    <div class="bar-label"><span>UI/UX Design &amp; System Flow (Figma, Canva, Draw.io)</span><b>92%</b></div>
+                    <div class="bar-track"><div class="bar-fill"></div></div>
+                </div>
+                <div class="bar-item" data-level="88">
+                    <div class="bar-label"><span>Web Development (HTML5, CSS3, JavaScript)</span><b>88%</b></div>
+                    <div class="bar-track"><div class="bar-fill"></div></div>
+                </div>
+                <div class="bar-item" data-level="85">
+                    <div class="bar-label"><span>Mobile &amp; Programming (Kotlin, Java, Python, C++)</span><b>85%</b></div>
+                    <div class="bar-track"><div class="bar-fill"></div></div>
+                </div>
+                <div class="bar-item" data-level="87">
+                    <div class="bar-label"><span>Database Management (MySQL, MariaDB, Firebase)</span><b>87%</b></div>
+                    <div class="bar-track"><div class="bar-fill"></div></div>
+                </div>
+                <div class="bar-item" data-level="94">
+                    <div class="bar-label"><span>Microsoft Office (Word, Excel, PowerPoint)</span><b>94%</b></div>
+                    <div class="bar-track"><div class="bar-fill"></div></div>
+                </div>
+            </div>
+
+            <div class="skills-side">
+                <div class="card stack-card reveal">
+                    <h3>🧩 Stack &amp; Soft Skills</h3>
+                    <div class="about-tags" id="stackTags">
+                        <span class="tag">Figma</span><span class="tag">Kolaborasi Tim</span><span class="tag">Canva</span>
+                        <span class="tag">Python</span><span class="tag">Kotlin</span><span class="tag">Java</span><span class="tag">C++</span>
+                        <span class="tag">MySQL</span><span class="tag">MariaDB</span><span class="tag">Firebase</span>
+                        <span class="tag">MS Excel &amp; Word</span>
+                    </div>
+                    <div class="mini-certs" id="miniCerts"></div>
+                </div>
+
+                <div class="card lang-card reveal">
+                    <h3>Bahasa</h3>
+                    <p class="skill"><span class="skill-ico">🇮🇩</span>Indonesia</p>
+                    <p class="skill"><span class="skill-ico">🇬🇧</span>Inggris</p>
+                    <p class="skill"><span class="skill-ico">🗣️</span>Aceh</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. EXPERIENCE & ACHIEVEMENT -->
+    <section id="experience" class="alt">
+        <div class="section-head center">
+            <h2>Experience &amp; Achievement</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="timeline">
+            <div class="card tl-item reveal">
+                <span class="tl-dot">🏆</span>
+                <p class="period">2026 · Prestasi</p>
+                <h3>Silver Medal, 2nd IFLC</h3>
+                <p>Meraih medali perak pada 2nd International Future Leaders Competition (2nd IFLC) di Malaysia.</p>
+            </div>
+            <div class="card tl-item reveal">
+                <span class="tl-dot">🌏</span>
+                <p class="period">2026 · Acara</p>
+                <h3>Nusantara Resilience</h3>
+                <p>Mengikuti acara Nusantara Resilience di bidang Teknologi Informasi.</p>
+            </div>
+            <div class="card tl-item reveal">
+                <span class="tl-dot">🤝</span>
+                <p class="period">2026 - 2027 · Organisasi</p>
+                <h3>Kepala Divisi Humas, HIMATIF</h3>
+                <p>Memimpin divisi hubungan masyarakat di Himpunan Mahasiswa Teknologi Informasi.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5b. CERTIFICATES -->
+    <section id="certificates">
+        <div class="section-head center">
+            <h2>Certificates &amp; Awards</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="cert-filter" id="certFilter" role="group" aria-label="Filter sertifikat"></div>
+        <div class="cert-grid" id="certGrid"></div>
+    </section>
+
+    <div class="modal" id="certModal" hidden>
+        <div class="modal-backdrop" data-close></div>
+        <div class="modal-box card" role="dialog" aria-modal="true" aria-labelledby="certTitle">
+            <button type="button" class="modal-close" data-close aria-label="Tutup">✕</button>
+            <div class="modal-media" id="certMedia"></div>
+            <div class="modal-info">
+                <p class="period" id="certMeta"></p>
+                <h3 id="certTitle"></h3>
+                <p id="certDesc"></p>
+                <dl class="info-list" id="certDetail"></dl>
+                <a class="btn btn-outline btn-small" id="certLink" target="_blank" rel="noopener" hidden>Verifikasi kredensial ↗</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- 6. PORTFOLIO -->
+    <section id="portfolio" class="alt">
+        <div class="section-head center">
+            <h2>My Portfolio</h2>
+            <div class="bar"></div>
+        </div>
+        <div class="grid-2">
+            <div class="card project reveal">
+                <div class="thumb thumb-a"><span>&lt;/&gt;</span></div>
+                <div class="project-body">
+                    <h3>Website CV Digital</h3>
+                    <p>Website pribadi interaktif dengan 7 bagian, mode gelap,
+                    animasi skill, dan form kontak. Dibuat untuk UAS Aplikasi Berbasis Web.</p>
+                    <div class="about-tags">
+                        <span class="tag small">HTML</span>
+                        <span class="tag small">CSS</span>
+                        <span class="tag small">JavaScript</span>
+                    </div>
+                </div>
+            </div>
+            <div class="card project reveal">
+                <div class="thumb thumb-b"><span>🐙</span></div>
+                <div class="project-body">
+                    <h3>Repositori GitHub</h3>
+                    <p>Kumpulan proyek dan latihan pemrograman saya tersimpan di GitHub.</p>
+                    <div class="about-tags">
+                        <span class="tag small">GitHub</span>
+                    </div>
+                    <a class="btn btn-outline btn-small" href="https://github.com/lisarahmadaniismail24" target="_blank" rel="noopener">Buka GitHub ↗</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. CONTACT -->
+    <section id="contact">
+        <div class="contact-wrap">
+            <div class="contact-intro">
+                <h2>Contact Me</h2>
+                <div class="bar"></div>
+                <p>Mari terhubung. Hubungi saya lewat kontak berikut atau kirim pesan lewat formulir.</p>
+                <ul class="contact-list">
+                    <li><span>✉️</span><a href="mailto:lisalubis93@gmail.com">lisalubis93@gmail.com</a></li>
+                    <li><span>📸</span><a href="https://instagram.com/Lisalubiss_" target="_blank" rel="noopener">@Lisalubiss_</a></li>
+                    <li><span>🐙</span><a href="https://github.com/lisarahmadaniismail24" target="_blank" rel="noopener">github.com/lisarahmadaniismail24</a></li>
+                    <li><span>📍</span>Meulaboh, Aceh</li>
+                </ul>
+            </div>
+
+            <div class="card form-card">
+                <form onsubmit="kirimPesan(event)">
+                    <label for="nama">Nama</label>
+                    <input type="text" id="nama" placeholder="Nama kamu" required>
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Email kamu" required>
+                    <label for="pesan">Pesan</label>
+                    <textarea id="pesan" placeholder="Tulis pesan..." required></textarea>
+                    <button type="submit" class="btn-full">Kirim Pesan</button>
+                </form>
+                <p id="hasil"></p>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Lisa Rahmadani Ismail L - My Digital CV</p>
+    </footer>
+
+    <button id="topBtn" onclick="keAtas()" aria-label="Kembali ke atas">↑</button>
+
+    <script src="script.js"></script>
+</body>
+</html>
